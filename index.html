@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Cleopatra’s Cake, Antalya butik pasta</title><meta name="description" content="Antalya Muratpaşa'da doğum günü, düğün ve kişiye özel butik pastalar. Pastanı süsle, siparişini ver.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23f7b3bf'/%3E%3Cg fill='%23fffaf0'%3E%3Ccircle cx='16' cy='8' r='4.2'/%3E%3Ccircle cx='23' cy='13' r='4.2'/%3E%3Ccircle cx='20.5' cy='21.5' r='4.2'/%3E%3Ccircle cx='11.5' cy='21.5' r='4.2'/%3E%3Ccircle cx='9' cy='13' r='4.2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="stil.css"><link rel="stylesheet" href="randevu.css"></head><body>
+<main>
+<section id="tezgah"><canvas id="tuval" role="img" aria-label="Döner tablada yukarıdan görünen pasta. Seçtiğin süsler ve yazı pastanın üstüne geliyor."></canvas>
+<h1>Cleopatra’s <span>Cake</span></h1>
+<div id="takim"><div id="sekme" role="tablist" aria-label="Pastayı hazırla"></div>
+<div class="b" id="b0"><p id="ne">Bir süs seç, pastadaki noktaya dokun.</p><div id="susler" role="radiogroup" aria-label="Süsler"></div><label id="cevre"><input type="checkbox" checked> Bütün sırayı doldur</label></div>
+<div class="b" id="b1" hidden><p>Pastanın kreması</p><div id="renk" role="radiogroup" aria-label="Krema rengi"></div></div>
+<div class="b" id="b2" hidden><label class="ya">Pastaya ne yazalım?<input id="yazi" maxlength="24" value="İyi ki doğdun" autocomplete="off" spellcheck="false"></label><div id="tip" role="radiogroup" aria-label="Yazı biçimi"></div><div id="boyren"><div id="boy" role="radiogroup" aria-label="Yazı büyüklüğü"></div><div id="yrenk" role="radiogroup" aria-label="Yazı rengi"></div></div></div>
+<div class="b" id="b3" hidden><p id="fne">Fotoğrafını seç, pastanın ortasına basılsın.</p><input type="file" id="dosya" accept="image/*" class="giz"><div id="fust"><label for="dosya" id="fsec">Fotoğraf seç</label><button type="button" id="fsil" hidden>Fotoğrafı kaldır</button></div><div id="fayar" hidden><div id="bicim" role="radiogroup" aria-label="Fotoğraf biçimi"></div><label class="ya">Yakınlaştır<input type="range" id="yakin" min="1" max="3" step=".02" value="1"></label></div></div>
+<div id="alt"><button type="button" id="geri">Geri al</button><button type="button" id="sil">Baştan başla</button></div></div></section>
+<section id="siparis"><canvas id="kucuk" width="900" height="900" role="img" aria-label="Süslediğin pasta"></canvas>
+<div><h2>Bu pastayı yapalım.</h2><div class="s"><span>Kaç kişilik?</span><button type="button" id="az" aria-label="Azalt">−</button><output id="kisi">12</output><button type="button" id="cok" aria-label="Artır">+</button></div>
+<fieldset id="nasil"><legend>Nasıl ulaşsın?</legend></fieldset></div>
+<div id="mesaj"><p id="cumle"></p><div><a href="#randevu">Gün ve saat seç</a><button type="button" id="kopya">Mesajı kopyala</button></div></div></section>
+<section id="randevu"></section>
+<section id="vitrin"><img src="img/pastalar.webp" width="2200" height="1228" loading="lazy" alt="Çiçekli iki katlı beyaz pasta, çilekli pembe pasta ve fıstıklı çikolatalı pasta"><h2>Düğüne, doğum gününe, sebepsiz yere.</h2></section>
+<footer><div><p id="acik" role="status"></p><p>Pazartesi kapalıyız. Çarşamba 10.00–22.30, diğer günler 24 saat.</p></div><div><address>Varlık Mahallesi, 175. Sokak No: 8<br>07010 Muratpaşa, Antalya</address><p><a href="tel:+905300625707">0530 062 57 07</a><a href="https://www.google.com/maps/search/?api=1&query=Cleopatra%27s+Cake+Butik+Pasta+Antalya" target="_blank" rel="noopener">Yol tarifi al</a></p></div>
+<small>Örnek tasarımdır, işletmenin resmî sitesi değildir. Fotoğraflar temsilîdir.</small></footer>
+</main><script src="site.js"></script><script src="randevu-ayar.js"></script><script src="randevu-ortak.js"></script><script src="randevu.js"></script></body></html>

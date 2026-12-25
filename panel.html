@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Panel</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23333'/%3E%3Cpath d='M7 11h18v14H7zM7 7h18v3H7z' fill='%23fff'/%3E%3C/svg%3E"><link rel="stylesheet" href="panel.css"></head><body>
+<header><div><h1 id="isim"></h1><p id="ozet"></p></div><a href="index.html#randevu">Siteye dön</a></header>
+<main><section id="sol"><h2 id="bsay"></h2><ul id="liste"></ul>
+<div id="kural"><h2>Kurallar</h2><div class="sy" id="kap"><span>Aynı saatte en çok kaç kayıt?</span><button type="button" aria-label="Azalt">−</button><output></output><button type="button" aria-label="Artır">+</button></div><div class="sy" id="onc"><span>En erken kaç gün sonrasına?</span><button type="button" aria-label="Azalt">−</button><output></output><button type="button" aria-label="Artır">+</button></div></div>
+<p id="den">Deneme sürümü, kayıtlar yalnız bu bilgisayarda. <button type="button" id="ornek">Örnek kayıt koy</button> <button type="button" id="temiz">Kayıtları temizle</button></p></section>
+<section id="sag"><div id="ust"><div class="gr"><button type="button" id="gh">Hafta</button><button type="button" id="gd"></button></div><b id="aralik" aria-live="polite"></b><div class="gr"><button type="button" id="geri" aria-label="Geri">‹</button><button type="button" id="bug">Bugün</button><button type="button" id="ileri" aria-label="İleri">›</button></div></div><p id="ipd">Satılan güne dokun, dolu olsun. Sitede o günü yazan çift hemen görür.</p><div id="tablo"></div></section></main>
+<p id="haber" role="status" hidden></p><dialog id="kutu"><button type="button" id="kapat">Kapat</button><div id="ic"></div></dialog>
+<script src="randevu-ayar.js"></script><script src="randevu-ortak.js"></script><script src="panel.js"></script></body></html>
